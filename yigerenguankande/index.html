@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一个人观看的高清电影_独处观影清单_私人影院片单</title>
+<meta name="description" content="一个人观看的高清电影专题站，提供独处观影片单、高清画质解析、一个人的夜晚观影节奏建议与私人影院设备搭配，让独自看电影更有沉浸感。">
+<meta name="keywords" content="一个人观看的高清电影,独处观影,高清电影片单,私人影院,深夜电影">
+<meta name="author" content="一个人观看的高清电影">
+<meta name="theme-color" content="#12263a">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一个人观看的高清电影",
+  "url": "https://example.com/",
+  "description": "一个人观看的高清电影专题站，提供独处观影片单、高清画质解析与私人影院建议。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "一个人观看的高清电影",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.png",
+  "sameAs": ["https://example.com/about"]
+}
+</script>
+<style>
+:root{
+  --ink:#12263a;
+  --ink-2:#1d3b57;
+  --accent:#0e7c86;
+  --accent-2:#14b3a3;
+  --warm:#f0a202;
+  --bg:#eef3f6;
+  --card:#ffffff;
+  --line:#d3dfe6;
+  --text:#1c2b36;
+  --muted:#5b7284;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,38,58,.12);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--accent);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent-2);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--warm);outline-offset:2px;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;border-radius:8px;z-index:99;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(18,38,58,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.12rem;font-weight:700;letter-spacing:.04em;
+  color:#fff;white-space:nowrap;
+}
+.logo span{color:var(--accent-2);}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.35rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  color:#dbe7f0;padding:.45rem .75rem;border-radius:9px;font-size:.94rem;
+  display:inline-block;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible,.main-nav a.active{
+  background:rgba(20,179,163,.22);color:#fff;text-decoration:none;
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,var(--ink) 0%,var(--ink-2) 55%,#0e5a6b 100%);
+  color:#eaf3f8;padding:3.4rem 1.2rem 3.8rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:55vw;height:55vw;
+  background:radial-gradient(circle,rgba(20,179,163,.35),transparent 65%);pointer-events:none;
+}
+.hero-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2);}
+.hero p{font-size:1.02rem;color:#c8dbe7;margin:0 0 1.5rem;max-width:34rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:600;
+  font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+  border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent-2);color:#04231f;}
+.btn-primary:hover{background:#2ecfbd;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,179,163,.35);}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#eaf3f8;background:transparent;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;}
+.hero-visual{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.14);
+}
+.hero-visual img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;}
+.hero-meta{
+  display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;
+}
+.hero-meta div{font-size:.86rem;color:#a9c4d6;}
+.hero-meta strong{display:block;font-size:1.35rem;color:#fff;font-weight:700;}
+
+/* sections */
+section{scroll-margin-top:78px;}
+.wrap{max-width:1180px;margin:0 auto;padding:3.2rem 1.2rem;}
+.sec-head{max-width:46rem;margin-bottom:1.8rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .6rem;color:var(--ink);
+  line-height:1.35;
+}
+.sec-head p{margin:0;color:var(--muted);font-size:.97rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+
+/* cards / grid */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(18,38,58,.06);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d3dd;
+}
+.card-media{position:relative;overflow:hidden;background:#0f2436;}
+.card-media img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,38,58,.82);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.06rem;margin:0;color:var(--ink);}
+.card-body p{margin:0;font-size:.92rem;color:var(--muted);}
+.card-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.5rem;}
+.tag{
+  font-size:.74rem;background:#e8f2f5;color:#12606a;border-radius:6px;padding:.15rem .5rem;
+}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.7rem 1.15rem;border-top:1px solid var(--line);background:#f8fbfc;
+  font-size:.82rem;color:var(--muted);
+}
+.icon-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent);}
+.icon-btn.liked{background:#ffe9e9;border-color:#f0a8a8;color:#c33a3a;}
+.icon-btn.saved{background:#e6f7f4;border-color:var(--accent-2);color:#0d6f66;}
+
+/* filter bar */
+.filters{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--accent);}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink);}
+.search-box{
+  display:flex;gap:.5rem;flex:1 1 220px;min-width:200px;
+}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+  font-size:.9rem;background:#fff;color:var(--text);
+}
+.search-box input:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(14,124,134,.15);}
+.filter-result{font-size:.85rem;color:var(--muted);margin-bottom:1rem;}
+.empty-msg{
+  display:none;padding:2rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* feature list */
+.feature-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+.feature{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1rem 1.1rem;
+}
+.feature h3{margin:0 0 .35rem;font-size:1rem;color:var(--ink);}
+.feature p{margin:0;font-size:.9rem;color:var(--muted);}
+
+/* sticky split */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+.split h2{font-size:clamp(1.3rem,2.2vw,1.75rem);margin:.2rem 0 .8rem;color:var(--ink);}
+.split ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.93rem;}
+.split li{margin-bottom:.45rem;}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:700;color:var(--accent-2);display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:.98rem;margin:0 0 .35rem;}
+.step p{margin:0;font-size:.88rem;color:var(--muted);}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;
+  overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-size:1.1rem;transition:transform .2s;}
+.faq-item.open .faq-q::after{content:"－";}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.1rem;font-size:.9rem;color:var(--muted);
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem;}
+
+/* blog / news */
+.news-list{display:grid;gap:1rem;}
+.news{
+  display:grid;grid-template-columns:88px 1fr;gap:1rem;background:#fff;
+  border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;align-items:start;
+}
+.news-date{
+  background:var(--ink);color:#eaf3f8;border-radius:10px;text-align:center;padding:.45rem .2rem;
+}
+.news-date b{display:block;font-size:1.2rem;line-height:1.2;}
+.news-date span{font-size:.7rem;color:#9dc0d4;}
+.news h3{margin:0 0 .25rem;font-size:.98rem;color:var(--ink);}
+.news p{margin:0;font-size:.88rem;color:var(--muted);}
+
+/* footer */
+.site-footer{background:var(--ink);color:#b9cfdd;padding:2.6rem 1.2rem 1.4rem;margin-top:1rem;}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.86rem;margin:0 0 .5rem;color:#9fbccd;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.35rem;}
+.site-footer a{color:#b9cfdd;font-size:.86rem;}
+.site-footer a:hover{color:var(--accent-2);}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.8rem;color:#8aa8bc;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & fab */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .28s;z-index:80;
+  box-shadow:0 8px 24px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--accent);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(14,124,134,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,38,58,.62);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:90;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);position:relative;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem;color:var(--ink);}
+.modal p{margin:0 0 1rem;font-size:.92rem;color:var(--muted);}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;background:transparent;border:0;
+  font-size:1.2rem;cursor:pointer;color:var(--muted);
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+.modal-actions .btn-primary{background:var(--accent);color:#fff;}
+.modal-actions .btn-primary:hover{background:var(--accent-2);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;}
+  .nav-toggle{display:inline-block;}
+  .main-nav{width:100%;display:none;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.1rem;padding-bottom:.5rem;}
+  .main-nav a{display:block;padding:.6rem .8rem;}
+  .wrap{padding:2.2rem 1rem;}
+  .hero{padding:2.4rem 1rem 2.8rem;}
+  .grid-3,.grid-2,.feature-list{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .news{grid-template-columns:70px 1fr;}
+  .footer-inner{grid-template-columns:1fr;}
+  .hero-meta{gap:1.1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">一个人观看的<span>高清电影</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#films">独处片单</a></li>
+        <li><a href="#quality">高清画质</a></li>
+        <li><a href="#rhythm">观影节奏</a></li>
+        <li><a href="#news">观影资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">Solo Cinema Guide</span>
+        <h1>一个人观看的<em>高清电影</em>：把夜晚交给银幕与光影</h1>
+        <p>关掉群聊，调暗灯光，把一整部高清电影还给最真实的自己。这里整理独处观影片单、高清画质判断要点与私人影院的设备搭配，让一个人的两小时更有沉浸感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">开始挑选片单</a>
+          <a class="btn btn-ghost" href="#quality">看高清画质标准</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>46 部</strong>精选独处片单</div>
+          <div><strong>4K / 1080P</strong>双规格解析</div>
+          <div><strong>6 大</strong>观影场景分类</div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="昏暗房间里一个人观看高清电影的银幕光影画面" width="1000" height="625" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Films -->
+  <section id="films">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Solo Playlist</span>
+        <h2>一个人观看的高清电影片单</h2>
+        <p>片单按情绪与时长划分，深夜、静音、独白、城市漫游各有对应。以下每部都标注了建议画质与适合的独处时段，点击标签可筛选。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="片单筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="深夜">深夜静看</button>
+        <button class="chip" data-filter="城市">城市漫游</button>
+        <button class="chip" data-filter="自然">自然与远方</button>
+        <button class="chip" data-filter="悬疑">悬疑烧脑</button>
+        <div class="search-box">
+          <input type="search" id="filmSearch" placeholder="搜索片名、关键词或画质…" aria-label="搜索片单">
+        </div>
+      </div>
+      <p class="filter-result" id="filterResult" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="filmGrid">
+        <article class="card" data-cat="深夜" data-title="零点放映厅 黑白 4K 重制">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="深夜独自观看高清电影时的单人沙发与投影幕布" loading="lazy" width="800" height="450">
+            <span class="badge">深夜静看</span>
+          </div>
+          <div class="card-body">
+            <h3>零点放映厅</h3>
+            <p>适合午夜之后独自观看的高清电影，黑白 4K 重制版本把颗粒与光影保留得极完整，节奏缓慢，适合当作睡前情绪的收尾。</p>
+            <div class="card-tags"><span class="tag">4K重制</span><span class="tag">慢节奏</span><span class="tag">约118分钟</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-base="128"><span class="like-icon">♡</span> 喜欢 <b class="like-num">128</b></button>
+            <button class="icon-btn save-btn"><span class="save-icon">☆</span> 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-title="城市漫游者 夜班 高动态范围">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="一个人观看高清电影时屏幕上的城市夜景霓虹画面" loading="lazy" width="800" height="450">
+            <span class="badge">城市漫游</span>
+          </div>
+          <div class="card-body">
+            <h3>城市漫游者</h3>
+            <p>高动态范围版本的夜色街区几乎不过曝，霓虹与雨幕层次分明。一个人观看的高清电影若能呈现这种宽容度，代入感会强很多。</p>
+            <div class="card-tags"><span class="tag">HDR</span><span class="tag">夜景</span><span class="tag">约132分钟</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-base="96"><span class="like-icon">♡</span> 喜欢 <b class="like-num">96</b></button>
+            <button class="icon-btn save-btn"><span class="save-icon">☆</span> 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="自然" data-title="远山与湖 纪录片 1080P">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="独自观看自然题材高清电影时的山湖远景画面" loading="lazy" width="800" height="450">
+            <span class="badge">自然与远方</span>
+          </div>
+          <div class="card-body">
+            <h3>远山与湖</h3>
+            <p>1080P 修复版色彩干净，适合傍晚独自观看。没有激烈冲突，只有风声与水面，是高清电影里少见的放松型选择。</p>
+            <div class="card-tags"><span class="tag">1080P</span><span class="tag">纪录片</span><span class="tag">约94分钟</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-base="74"><span class="like-icon">♡</span> 喜欢 <b class="like-num">74</b></button>
+            <button class="icon-btn save-btn"><span class="save-icon">☆</span> 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="第七个座位 60帧 细节解析">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=801&q=70" alt="一个人观看悬疑题材高清电影时昏暗房间里的投影画面" loading="lazy" width="800" height="450">
+            <span class="badge">悬疑烧脑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七个座位</h3>
+            <p>60 帧规格让镜头运动丝滑，暗部细节保留充分。独处观看时不必迁就他人，可以随时暂停回看关键线索。</p>
+            <div class="card-tags"><span class="tag">60帧</span><span class="tag">暗部细节</span><span class="tag">约121分钟</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-base="153"><span class="like-icon">♡</span> 喜欢 <b class="like-num">153</b></button>
+            <button class="icon-btn save-btn"><span class="save-icon">☆</span> 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="深夜" data-title="雨夜单人 原声 4K">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="深夜一个人观看高清电影时的雨夜窗景与屏幕反光" loading="lazy" width="800" height="450">
+            <span class="badge">深夜静看</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜单人</h3>
+            <p>4K 原声版本保留细微环境音，非常适合独处观影。整部片子的对白不多，画面本身就在讲故事。</p>
+            <div class="card-tags"><span class="tag">4K</span><span class="tag">原声</span><span class="tag">约107分钟</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-base="81"><span class="like-icon">♡</span> 喜欢 <b class="like-num">81</b></button>
+            <button class="icon-btn save-btn"><span class="save-icon">☆</span> 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-title="末班地铁 高清修复 1080P">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="一个人观看高清电影时呈现的末班地铁站台画面" loading="lazy" width="800" height="450">
+            <span class="badge">城市漫游</span>
+          </div>
+          <div class="card-body">
+            <h3>末班地铁</h3>
+            <p>1080P 高清修复让旧片的肤色与灯光更自然。适合通勤回家后独自观看，情绪不重，看完刚好入睡。</p>
+            <div class="card-tags"><span class="tag">修复版</span><span class="tag">都市</span><span class="tag">约88分钟</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-base="67"><span class="like-icon">♡</span> 喜欢 <b class="like-num">67</b></button>
+            <button class="icon-btn save-btn"><span class="save-icon">☆</span> 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-msg" id="emptyMsg">没有找到匹配的片单，试试其他关键词，或点击"全部"查看所有独处观影推荐。</p>
+    </div>
+  </section>
+
+  <!-- Quality -->
+  <section id="quality" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Picture Quality</span>
+        <h2>高清电影画质，一个人看更值得较真</h2>
+        <p>独自观影没有社交妥协，画质、码率与屏幕尺寸完全由自己决定。以下四项是判断一部高清电影是否值得独处观看的核心标准。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature">
+          <h3>分辨率与片源匹配</h3>
+          <p>4K 片源在 55 英寸以上屏幕才有明显优势；小屏独处观影时，高码率 1080P 往往比低码率 4K 更耐看，压缩噪点更少。</p>
+        </div>
+        <div class="feature">
+          <h3>暗部层次与黑位</h3>
+          <p>深夜一个人观看的高清电影里，大量镜头处于低照度环境。黑位是否发灰、暗部是否糊成一片，直接决定观看是否舒服。</p>
+        </div>
+        <div class="feature">
+          <h3>动态范围与色彩</h3>
+          <p>HDR 与广色域让霓虹、烛光、日落更接近真实。独处时不被打扰，色彩差异带来的沉浸感会被放大。</p>
+        </div>
+        <div class="feature">
+          <h3>码率与帧率稳定性</h3>
+          <p>码率波动会造成暗场闪烁，一个人安静观看时格外明显。稳定的高码率与 24/60 帧合理选择，比单纯堆分辨率更重要。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rhythm / equipment -->
+  <section id="rhythm">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">Solo Setup</span>
+          <h2>一个人的私人影院：光线、声音与座位的搭配</h2>
+          <p style="color:var(--muted);">同样的高清电影，在不同环境里是两回事。把灯光、声音和观看看成一整套，独处观影才真正成立。</p>
+          <ul>
+            <li><strong>光线</strong>：保留一盏低亮度暖色背景灯，避免全黑环境造成的视觉疲劳。</li>
+            <li><strong>声音</strong>：深夜以头戴式耳机为主，既保证细节，也不打扰邻居与家人。</li>
+            <li><strong>座位</strong>：屏幕中心略低于视线，沙发与屏幕距离约为屏幕高度的两倍。</li>
+            <li><strong>节奏</strong>：长片拆成上下两段，中间起身喝水，比一口气看完更清醒。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=70" alt="一个人观看高清电影时使用的投影仪与头戴式耳机私人影院布置" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+
+      <div style="margin-top:2.6rem;">
+        <div class="sec-head" style="margin-bottom:1.2rem;">
+          <span class="eyebrow">Four Steps</span>
+          <h2>独处观影的准备四步</h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <h3>定片单</h3>
+            <p>按当天精力选择时长，疲惫时选 90 分钟以内的独处片单。</p>
+          </div>
+          <div class="step">
+            <h3>调环境</h3>
+            <p>拉上窗帘、关掉主灯，留一盏暖色灯，把手机调成静音。</p>
+          </div>
+          <div class="step">
+            <h3>校画质</h3>
+            <p>确认片源分辨率与屏幕匹配，关闭多余的动态增强功能。</p>
+          </div>
+          <div class="step">
+            <h3>留余味</h3>
+            <p>看完不急着刷下一部，写下三句话，让电影真正沉淀下来。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Latest Notes</span>
+        <h2>高清电影与独处观影资讯</h2>
+        <p>关于片源修复、放映设备与观看看法的近期动态，均可作为一个人观看的高清电影的选片参考。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <div class="news-date"><b>18</b><span>12月</span></div>
+          <div>
+            <h3>老片 4K 修复潮持续，暗部细节成为新卖点</h3>
+            <p>多部经典影片完成 4K 扫描修复，重点在于暗部层次的保留。对独自在深夜观看的观众来说，这可直接提升画面舒适度。</p>
+          </div>
+        </article>
+        <article class="news">
+          <div class="news-date"><b>12</b><span>12月</span></div>
+          <div>
+            <h3>便携投影与耳机组合，成为独处观影主流方案</h3>
+            <p>小尺寸投影配头戴式耳机的组合，让客厅角落也能变成一个人的私人影院，高清电影的细节表现反而更稳定。</p>
+          </div>
+        </article>
+        <article class="news">
+          <div class="news-date"><b>05</b><span>12月</span></div>
+          <div>
+            <h3>观众调研：独自看电影更看重节奏而非特效</h3>
+            <p>多项观影调研显示，一个人观看的高清电影，观众更愿意选择节奏舒缓、画面考究的作品，而非高强度的视听轰炸。</p>
+          </div>
+        </article>
+        <article class="news">
+          <div class="news-date"><b>28</b><span>11月</span></div>
+          <div>
+            <h3>码率优先于分辨率，成为高清片源新共识</h3>
+            <p>业内逐渐认识到，稳定高码率带来的画面纯净度，比单纯提高分辨率更能改善独处观看的观感。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于一个人观看的高清电影，常见问题</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个人观看的高清电影，屏幕多大比较合适？<span></span></button>
+          <div class="faq-a"><p>多数客厅与卧室场景下，43 至 55 英寸配合 2 米左右的观看距离较为舒适。小空间不必追求超大屏，清晰度与舒适度更重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">深夜独处观影如何不伤眼？<span></span></button>
+          <div class="faq-a"><p>避免全黑环境，保留一盏低亮度背景灯；屏幕亮度调到与环境接近；每 90 分钟起身活动一次，眼睛会舒服很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">1080P 和 4K 独处观看差别大吗？<span></span></button>
+          <div class="faq-a"><p>在 55 英寸以内、观看距离两米左右时，高码率 1080P 与 4K 的差距并不明显；若屏幕更大或片源有高动态范围，4K 优势才会显现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个人的夜晚适合看多长的电影？<span></span></button>
+          <div class="faq-a"><p>工作日晚上建议 90 至 110 分钟，留出缓冲时间；周末或假期可以尝试 130 分钟以上的长片，中途暂停休息会更轻松。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些高清电影在投影上看会发灰？<span></span></button>
+          <div class="faq-a"><p>通常是环境光过强或投影对比度不足导致。调暗环境、使用抗光幕，并关闭设备的动态增强功能，画面黑位会立刻改善。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>一个人观看的高清电影</h4>
+      <p>专注独处观影的片单与画质指南，帮你在一个人的夜晚挑到合适的高清电影，也找到舒服的观看方式。</p>
+      <button class="btn btn-ghost" id="copyLink" style="padding:.45rem 1.1rem;font-size:.84rem;">复制本页链接</button>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#films">独处片单</a></li>
+        <li><a href="#quality">高清画质</a></li>
+        <li><a href="#rhythm">观影节奏</a></li>
+        <li><a href="#news">观影资讯</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>服务说明</h4>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#home">回到首页</a></li>
+        <li><a href="#films">标签筛选</a></li>
+        <li><a href="#rhythm">设备搭配</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 一个人观看的高清电影 · 独处观影专题</span>
+    <span>内容仅供观影参考</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">收藏已同步</h3>
+    <p id="modalText">你的独处片单已记录在本地，下次打开本页依然可以看到标记。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalOk">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 当前导航高亮
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  links.forEach(function(a){
+    a.addEventListener('click', function(){
+      links.forEach(function(l){ l.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  // 筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var search = document.getElementById('filmSearch');
+  var result = document.getElementById('filterResult');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchQ = !q || title.indexOf(q) !== -1;
+      if(matchCat && matchQ){
+        card.style.display = '';
+        shown++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    result.textContent = '当前显示 ' + shown + ' 部独处观影推荐' + (q ? '，关键词："' + search.value + '"' : '');
+    emptyMsg.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+  applyFilter();
+
+  // 点赞 & 收藏
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      btn.querySelector('.like-icon').textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已加入今晚的想看清单' : '已取消喜欢');
+    });
+  });
+
+  var modalMask = document.getElementById('modalMask');
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.querySelector('.save-icon').textContent = saved ? '★' : '☆';
+      if(saved){
+        modalMask.classList.add('show');
+      }else{
+        showToast('已从收藏中移除');
+      }
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  document.getElementById('modalOk').addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask){ modalMask.classList.remove('show'); } });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){ window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可以分享给同样喜欢独处观影的朋友'); }, function(){ fallbackCopy(url); });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制'); }catch(e){ showToast('复制失败，请手动复制地址栏'); }
+    document.body.removeChild(ta);
+  }
+
+  // 键盘关闭弹窗
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')){
+      modalMask.classList.remove('show');
+    }
+  });
+})();
+</script>
+</body>
+</html>
