@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>坛草电影网在线看_高清影视资源站_热门电影在线观看</title>
+<meta name="description" content="坛草电影网在线看提供高清电影与剧集在线观看，精选华语热门影片、经典老片与高分佳作，界面清爽、加载流畅，随时随地发现好电影。">
+<meta name="keywords" content="坛草电影网在线看,高清影视,热门电影,在线观看,电影资源">
+<meta name="theme-color" content="#2f3a8f">
+<link rel="canonical" href="https://www.tancaodiy.com/">
+<style>
+:root{
+  --primary:#2f3a8f;
+  --primary-dark:#1f2766;
+  --primary-light:#5a67d8;
+  --accent:#e0a63c;
+  --ink:#1c2033;
+  --muted:#5d6480;
+  --line:#dfe3f0;
+  --bg:#f4f6fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,39,102,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{color:var(--primary-light)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.22rem;font-weight:800;color:var(--primary-dark);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary-light),var(--primary-dark));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;color:var(--primary-dark);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.55rem .85rem;border-radius:9px;color:var(--muted);
+  font-weight:600;font-size:.95rem;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible,.main-nav a.active{background:#eef0fb;color:var(--primary-dark)}
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 82% 18%,rgba(224,166,60,.22),transparent 42%),
+    linear-gradient(135deg,#232c74 0%,#3a47a8 55%,#4f5cc4 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:.9rem 0}
+.hero h1 em{font-style:normal;color:#ffd680}
+.hero p{color:#e2e6ff;max-width:34rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.3rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#25203a;box-shadow:0 8px 20px rgba(224,166,60,.32)}
+.btn-primary:hover{background:#f0b954;color:#25203a;transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.hero-poster{
+  border-radius:20px;overflow:hidden;box-shadow:0 18px 44px rgba(10,14,50,.42);
+  border:1px solid rgba(255,255,255,.22);transform:rotate(1.4deg);
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats div{font-size:.86rem;color:#cfd5ff}
+.hero-stats strong{display:block;font-size:1.45rem;color:#fff}
+/* section */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.95rem);margin:0 0 .55rem;color:var(--primary-dark)}
+.sec-head p{margin:0;color:var(--muted)}
+.tag-line{display:inline-block;font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:1.5px;text-transform:uppercase}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(31,39,102,.16);border-color:#c8cef2}
+.card-img{aspect-ratio:16/9;width:100%;object-fit:cover;background:#dfe3f5}
+.card-body{padding:1.1rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin:0 0 .45rem;font-size:1.07rem;color:var(--ink)}
+.card-meta{font-size:.82rem;color:var(--muted);margin-bottom:.6rem}
+.card-body p{margin:0 0 .9rem;font-size:.93rem;color:var(--muted);flex:1}
+.chip{
+  display:inline-block;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;
+  background:#eef0fb;color:var(--primary);font-weight:700;
+}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:.2rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:9px;
+  padding:.35rem .65rem;font-size:.82rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.icon-btn:hover{border-color:var(--primary-light);color:var(--primary)}
+.icon-btn.on{background:#eef0fb;border-color:var(--primary-light);color:var(--primary-dark)}
+/* filter bar */
+.filter-bar{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.8rem;box-shadow:var(--shadow);
+}
+.filter-bar input[type=search]{
+  flex:1 1 220px;min-width:0;padding:.6rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;color:var(--ink);background:#fafbff;
+}
+.filter-bar input[type=search]:focus{border-color:var(--primary-light);background:#fff}
+.tabs{display:flex;flex-wrap:wrap;gap:.45rem}
+.tab{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.86rem;font-weight:600;color:var(--muted);cursor:pointer;transition:.2s;
+}
+.tab:hover{border-color:var(--primary-light);color:var(--primary)}
+.tab.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.empty{display:none;padding:1.2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.35rem 1.3rem;border:1px solid var(--line);
+  transition:.25s;
+}
+.feature:hover{border-color:#c8cef2;transform:translateY(-3px)}
+.feature .num{
+  width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#eef0fb,#dde1fa);
+  color:var(--primary-dark);display:grid;place-items:center;font-weight:800;margin-bottom:.75rem;
+}
+.feature h3{margin:0 0 .4rem;font-size:1.03rem}
+.feature p{margin:0;font-size:.92rem;color:var(--muted)}
+/* article */
+.article-wrap{display:grid;grid-template-columns:1fr;gap:1.6rem}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.3rem,3vw,2.1rem);
+  box-shadow:var(--shadow);
+}
+.article-card h2{margin-top:0;color:var(--primary-dark);font-size:clamp(1.3rem,2.6vw,1.75rem)}
+.article-card h3{color:var(--primary-dark);font-size:1.08rem;margin:1.4rem 0 .5rem}
+.article-card p{color:#3c4259}
+.article-card ul{color:#3c4259;padding-left:1.2rem}
+.article-card li{margin-bottom:.4rem}
+.meta-row{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem;padding-top:1.1rem;border-top:1px solid var(--line)}
+/* faq */
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1.05rem 1.2rem;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7f8fe}
+.faq-q .arrow{transition:transform .25s;color:var(--primary);font-weight:800;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.15rem;color:var(--muted);font-size:.94rem}
+.faq-a.open{display:block}
+/* footer */
+.site-footer{background:#1a2050;color:#c7cdf2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.9rem;color:#aeb6e6;margin:.3rem 0}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#c7cdf2;font-size:.9rem}
+.site-footer a:hover{color:#ffd680}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#98a1d6;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1c2033;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;z-index:99;transition:.3s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,22,50,.55);display:none;place-items:center;padding:1rem;z-index:90;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(12,16,45,.4);
+}
+.modal h3{margin-top:0;color:var(--primary-dark)}
+.modal p{color:var(--muted);font-size:.94rem}
+.modal-foot{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem}
+/* back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;border:0;
+  background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(31,39,102,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-poster{max-width:520px;margin-inline:auto;transform:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;box-shadow:0 12px 26px rgba(31,39,102,.12);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .actions{gap:.5rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="坛草电影网在线看">
+      <span class="logo-mark">坛</span>
+      <span>坛草电影网在线看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#screening">热映片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#feature">站内特色</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清片源 · 每日更新 · 清爽界面</span>
+        <h1>在<em>坛草电影网在线看</em>，把想看的好电影一次看够</h1>
+        <p>从华语新片到海外高分佳作，从经典重看到冷门宝藏，坛草电影网在线看以清晰分类和流畅加载，帮你更快找到今晚的观影清单。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#screening">开始挑选影片</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3200+</strong>收录影片</div>
+          <div><strong>28个</strong>细分类型</div>
+          <div><strong>每日</strong>片单更新</div>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70"
+             alt="影院银幕与观众席，展示坛草电影网在线看的高清观影氛围" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="screening">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">精选片单</span>
+        <h2>坛草电影网在线看本周热映片单</h2>
+        <p>按类型与关键词筛选，快速定位你想看的那一部。点击卡片上的按钮可以收藏到个人片单，喜欢的影片点一下赞，观看热度会在页面实时更新。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="movieSearch" placeholder="搜索片名、类型或看点，例如：悬疑 / 家庭 / 城市" aria-label="搜索影片">
+        <div class="tabs" id="typeTabs" role="tablist" aria-label="按类型筛选">
+          <button class="tab active" data-type="all" role="tab" aria-selected="true">全部</button>
+          <button class="tab" data-type="剧情" role="tab" aria-selected="false">剧情</button>
+          <button class="tab" data-type="悬疑" role="tab" aria-selected="false">悬疑</button>
+          <button class="tab" data-type="喜剧" role="tab" aria-selected="false">喜剧</button>
+          <button class="tab" data-type="纪录" role="tab" aria-selected="false">纪录</button>
+        </div>
+      </div>
+
+      <div class="cards" id="movieCards">
+        <article class="card" data-type="剧情" data-title="长夜灯火 城市 家庭 亲情">
+          <img class="card-img" src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70"
+               alt="夜景城市灯火，对应坛草电影网在线看剧情片《长夜灯火》" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="chip">剧情</span>
+            <h3>长夜灯火</h3>
+            <div class="card-meta">2026 · 118分钟 · 家庭</div>
+            <p>一座老城区的三代人，在搬迁与守候之间重新理解彼此。叙事克制，细节扎实。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="1264">♥ 1264</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑" data-title="雾港回声 悬疑 推理 犯罪">
+          <img class="card-img" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70"
+               alt="清晨雾气笼罩的海港，对应坛草电影网在线看悬疑片《雾港回声》" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="chip">悬疑</span>
+            <h3>雾港回声</h3>
+            <div class="card-meta">2025 · 104分钟 · 推理</div>
+            <p>一桩十年前的失踪案，被一盘旧录音重新翻开。线索层层递进，反转收得住。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="986">♥ 986</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="喜剧" data-title="周末不加班 喜剧 职场 轻喜">
+          <img class="card-img" src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70"
+               alt="热闹的观影场景与爆米花，对应坛草电影网在线看喜剧《周末不加班》" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="chip">喜剧</span>
+            <h3>周末不加班</h3>
+            <div class="card-meta">2026 · 96分钟 · 职场</div>
+            <p>三个同事被迫共同完成一场荒唐项目，笑点密集，收尾温情，适合放松时段观看。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="1542">♥ 1542</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录" data-title="山与河 纪录 自然 人文">
+          <img class="card-img" src="https://images.unsplash.com/photo-1454391304352-2bf4678b1a7a?auto=format&fit=crop&w=700&q=70"
+               alt="山谷与河道航拍画面，对应坛草电影网在线看纪录片《山与河》" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="chip">纪录</span>
+            <h3>山与河</h3>
+            <div class="card-meta">2025 · 88分钟 · 自然</div>
+            <p>跟随四季流转记录一条河的源头与入海，画面干净，配乐松弛，适合安静时段。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="731">♥ 731</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧情" data-title="旧书店的夏天 剧情 文艺 青春">
+          <img class="card-img" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70"
+               alt="摆满书籍的书架，对应坛草电影网在线看文艺剧情片《旧书店的夏天》" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="chip">剧情</span>
+            <h3>旧书店的夏天</h3>
+            <div class="card-meta">2024 · 112分钟 · 文艺</div>
+            <p>一间即将关门的小书店，四个常客各自带着未说出口的故事，节奏舒缓，余味很长。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="845">♥ 845</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑" data-title="第七层楼 悬疑 心理 惊悚">
+          <img class="card-img" src="https://images.unsplash.com/photo-1470723710355-95304d8aece4?auto=format&fit=crop&w=700&q=70"
+               alt="幽暗走廊灯光，对应坛草电影网在线看悬疑片《第七层楼》" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="chip">悬疑</span>
+            <h3>第七层楼</h3>
+            <div class="card-meta">2026 · 109分钟 · 心理</div>
+            <p>搬入新公寓的住户发现楼层编号不对劲，气氛营造到位，适合偏爱慢热悬疑的观众。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="1103">♥ 1103</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的影片，换个关键词或切换类型试试。</p>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">观影指南</span>
+        <h2>怎样在坛草电影网在线看找到合适的那一部</h2>
+        <p>面对海量片源，挑片比看片更容易耗掉时间。这里整理了几条实用思路，帮助你把选片时间压到最短。</p>
+      </div>
+      <div class="article-wrap">
+        <div class="article-card">
+          <h2>先定情绪，再定类型</h2>
+          <p>下班之后的两个小时和周末午后的两个小时，需要的影片完全不同。坛草电影网在线看把片源按照情绪做了轻量划分：想被治愈，就去看生活流剧情和治愈系纪录；想动脑，就进悬疑与推理专区；只想笑一场，喜剧与轻喜短片的节奏最稳。先确定当下的状态，再点开分类，比在列表里漫无目的地滑动要高效得多。</p>
+          <h3>善用关键词，而不是只用类型</h3>
+          <p>类型标签通常只有十几种，但真正决定观看体验的往往是更细的线索，比如「城市」「家庭」「职场」「青春」「自然」。站内搜索同时匹配片名、类型与看点描述，输入一个具体关键词，往往能筛出五六部气质相近的作品，方便横向对比。</p>
+          <h3>避开中途弃片的三个小习惯</h3>
+          <ul>
+            <li>先看时长：碎片时间优先选择90分钟以内的作品。</li>
+            <li>先看简介最后一句：那一句通常写的是风格与节奏，而不是剧情梗概。</li>
+            <li>把想看的先收藏：收藏夹相当于一个待看队列，周末一次批量挑选，比逐次翻找省力。</li>
+          </ul>
+          <h3>关于画质与加载</h3>
+          <p>坛草电影网在线看的片源均按屏幕自适应输出，网络条件一般时会优先保证流畅播放。移动端建议横屏观看并开启省电模式以外的正常亮度，色彩层次会更清晰；桌面端则推荐全屏模式，减少页面元素干扰。</p>
+          <div class="actions">
+            <button class="icon-btn" id="copyLink">🔗 复制本页链接</button>
+            <button class="icon-btn like-btn" data-count="326">♥ 326</button>
+            <button class="icon-btn" id="shareTip">↗ 分享观影清单</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feature">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">站内特色</span>
+        <h2>坛草电影网在线看更看重的四件事</h2>
+        <p>好的影视站点不应该让人迷路。我们把体验拆成四块，逐一做好。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>分类清晰</h3>
+          <p>类型、情绪、时长三个维度交叉筛选，任意组合都能得到可读的候选列表，避免无效滑动。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>自适应播放</h3>
+          <p>按设备与网络自动匹配清晰度，手机横屏、桌面全屏都保持画面比例正确，不拉伸不裁切。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>真实热度</h3>
+          <p>点赞与收藏数据由访问行为汇总，热度高的影片自然靠前，排行会随观看趋势同步变化。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04</div>
+          <h3>轻量页面</h3>
+          <p>页面结构精简，图片延迟加载，首屏渲染更快，在信号一般的环境下也能顺利打开。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">常见问题</span>
+        <h2>关于坛草电影网在线看的疑问解答</h2>
+        <p>点击问题即可展开答案，内容持续补充。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">坛草电影网在线看支持哪些设备观看？<span class="arrow">＋</span></button>
+          <div class="faq-a">页面采用响应式布局，手机、平板与桌面浏览器均可正常访问。移动端建议横屏观看以获得更完整的画面比例，桌面端可使用全屏模式减少干扰。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单多久更新一次？<span class="arrow">＋</span></button>
+          <div class="faq-a">片单每日更新，热门影片会优先进入推荐位；收藏夹中的影片若状态有变化，页面会给出对应提示，方便随时回看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索不到影片怎么办？<span class="arrow">＋</span></button>
+          <div class="faq-a">建议先用简短关键词搜索，例如只输入片名中的两到三个字；也可以切换到对应类型标签后浏览列表，命中率更高。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏有什么用？<span class="arrow">＋</span></button>
+          <div class="faq-a">点赞用于表达对影片的推荐，累计数值越高代表观看热度越强；收藏则相当于建立个人片单，方便之后集中回看，两种状态可在同一台设备上保留。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>坛草电影网在线看</h3>
+        <p>以清晰分类与流畅加载为核心的高清影视观看入口，每日整理热映片单、高分佳作与冷门宝藏，帮助观众更快找到想看的作品。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#screening">本周热映片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#feature">站内特色</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门类型</h3>
+        <ul>
+          <li><a href="#screening">剧情片 · 家庭与城市</a></li>
+          <li><a href="#screening">悬疑片 · 推理与心理</a></li>
+          <li><a href="#screening">喜剧片 · 职场轻喜</a></li>
+          <li><a href="#screening">纪录片 · 自然与人文</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 坛草电影网在线看 · 高清影视观看入口</span>
+      <span>内容每日整理 · 页面最后更新：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">已为你生成分享文案，可直接粘贴到聊天窗口，把这份片单推荐给同样爱看电影的朋友。</p>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" id="modalClose" style="color:#2f3a8f;border-color:#dfe3f0;background:#fff">关闭</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"坛草电影网在线看",
+  "url":"https://www.tancaodiy.com/",
+  "description":"坛草电影网在线看提供高清电影与剧集在线观看，精选华语热门影片、经典老片与高分佳作。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"坛草电影网在线看"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tancaodiy.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  const navToggle=document.getElementById('navToggle');
+  const mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    const open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(a=>{
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+      mainNav.querySelectorAll('a').forEach(x=>x.classList.remove('active'));
+      a.classList.add('active');
+    });
+  });
+
+  const toast=document.getElementById('toast');
+  let toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(()=>toast.classList.remove('show'),2200);
+  }
+
+  const searchInput=document.getElementById('movieSearch');
+  const tabs=document.querySelectorAll('.tab');
+  const cards=document.querySelectorAll('#movieCards .card');
+  const emptyTip=document.getElementById('emptyTip');
+  let activeType='all';
+
+  function applyFilter(){
+    const kw=searchInput.value.trim().toLowerCase();
+    let visible=0;
+    cards.forEach(card=>{
+      const type=card.dataset.type;
+      const text=(card.dataset.title+' '+card.querySelector('h3').textContent+' '+card.querySelector('p').textContent).toLowerCase();
+      const okType=(activeType==='all'||type===activeType);
+      const okKw=(kw===''||text.indexOf(kw)>-1);
+      const show=okType&&okKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible===0?'block':'none';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  tabs.forEach(tab=>{
+    tab.addEventListener('click',function(){
+      tabs.forEach(t=>{t.classList.remove('active');t.setAttribute('aria-selected','false');});
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      activeType=tab.dataset.type;
+      applyFilter();
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(btn=>{
+    btn.addEventListener('click',function(){
+      const on=btn.classList.toggle('on');
+      let count=parseInt(btn.dataset.count,10);
+      count=on?count+1:count-1;
+      btn.dataset.count=count;
+      btn.textContent='♥ '+count;
+      showToast(on?'已点赞，感谢推荐':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(btn=>{
+    btn.addEventListener('click',function(){
+      const on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入个人片单':'已从片单移除');
+    });
+  });
+
+  const copyLink=document.getElementById('copyLink');
+  copyLink.addEventListener('click',function(){
+    const url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(()=>showToast('链接已复制到剪贴板')).catch(()=>showToast('复制失败，请手动复制地址栏链接'));
+    }else{
+      showToast('链接已就绪：'+url);
+    }
+  });
+
+  const modalMask=document.getElementById('modalMask');
+  const modalClose=document.getElementById('modalClose');
+  const shareTip=document.getElementById('shareTip');
+  shareTip.addEventListener('click',function(){
+    modalMask.classList.add('show');
+  });
+  modalClose.addEventListener('click',function(){modalMask.classList.remove('show');});
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)modalMask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modalMask.classList.remove('show');});
+
+  document.querySelectorAll('.faq-q').forEach(q=>{
+    q.addEventListener('click',function(){
+      const expanded=q.getAttribute('aria-expanded')==='true';
+      const ans=q.nextElementSibling;
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      ans.classList.toggle('open',!expanded);
+    });
+  });
+
+  const toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  const sections=document.querySelectorAll('section[id]');
+  const navLinks=document.querySelectorAll('.main-nav a');
+  window.addEventListener('scroll',function(){
+    let current='top';
+    sections.forEach(sec=>{
+      if(window.scrollY>=sec.offsetTop-140){current=sec.id;}
+    });
+    navLinks.forEach(a=>{
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  });
+})();
+</script>
+</body>
+</html>
